@@ -5,7 +5,7 @@ A Raspberry Pi using Raspbian lite.
 
 
 ### Install Raspian 
-* link---
+* link to the official raspbian download page: [https://www.raspberrypi.org/downloads/noobs/](https://www.raspberrypi.org/downloads/noobs/)
 * create file ssh 
 
 ### Initial Setup
