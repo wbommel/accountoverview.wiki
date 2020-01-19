@@ -22,3 +22,7 @@ A Raspberry Pi using Raspbian lite.
 
 ### Update System
 run `sudo apt-get update` and `sudo apt-get upgrade` to keep your system up to date.
+
+### Install MariaDB
+run `sudo apt-get install mariadb-server` which will install the latest version which is in the official raspbian repositores. When I was writing this guide the most up to date stable version was 10.4. The raspbian repository already had the 10.3.17 which was fine.
+YOu can still get the latest version by using the official mariadb repository. I recommend reading the [knowledgebase article](https://mariadb.com/kb/en/installing-mariadb-deb-files/) on this topic.
