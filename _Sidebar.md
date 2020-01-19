@@ -1,3 +1,3 @@
-## [Home](https://github.com/wbommel/accountoverview/wiki)
+###[Home](https://github.com/wbommel/accountoverview/wiki)
 
-  ### [Installation and Setup](https://github.com/wbommel/accountoverview/wiki/Installation-and-Setup)
+  [Installation and Setup](https://github.com/wbommel/accountoverview/wiki/Installation-and-Setup)
