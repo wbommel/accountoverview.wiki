@@ -21,4 +21,4 @@ A Raspberry Pi using Raspbian lite.
   - set locales
 
 ### Update System
-rum `sudo apt-get update` and `sudo apt-get upgrade` to keep your system up to date.
+run `sudo apt-get update` and `sudo apt-get upgrade` to keep your system up to date.
